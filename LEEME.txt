@@ -1,0 +1,63 @@
+PROYECTO DE GIMNASIO - ESTRUCTURA MVC
+
+REQUISITOS
+- Laragon (Apache y MySQL) o servidor equivalente.
+- PHP 7.4 o superior con PDO MySQL habilitado.
+- MySQL/MariaDB.
+
+ESTRUCTURA DEL PROYECTO
+- modelos/Modelo.php: contiene las consultas y operaciones de la base de datos.
+- controladores/Controlador.php: recibe los formularios, valida los datos y llama al modelo.
+- vistas/: contiene las pantallas HTML que ve el usuario.
+- config/Conexion.php: realiza la conexión con MySQL.
+- includes/bootstrap.php: inicia la sesión y contiene funciones comunes.
+- assets/estilos.css: mantiene el diseño visual del sistema.
+
+Esta organización aplica el patrón MVC explicado en clase:
+1. Modelo: trabaja con la base de datos.
+2. Vista: muestra la información.
+3. Controlador: recibe las acciones del usuario y coordina el modelo y la vista.
+
+INSTALACIÓN
+1. Copiar la carpeta gimnasio dentro de htdocs.
+2. Iniciar Apache y MySQL desde Laragon
+3. Revisar config/Conexion.php. Por defecto utiliza:
+   host: localhost
+   base de datos: gimnasio_db
+   usuario: root
+   contraseña: jherson
+   Ajustar estos datos según la configuración local de MySQL.
+5. Abrir en el navegador:
+   http://localhost/gimnasio1/
+6. Iniciar sesión como Administrador con:
+   usuario: admin
+   contraseña: password
+
+ACCESO DE CLIENTES
+- El login permite elegir Administrador o Cliente.
+- Para crear una cuenta de Cliente, primero registra a la persona en el módulo Socios.
+- Luego entra en Usuarios y crea una cuenta con rol Cliente.
+- Usa exactamente el mismo correo electrónico en la ficha del socio y en la cuenta de usuario.
+- El cliente podrá consultar su membresía, asistencias del mes, seguimiento físico y rutinas activas.
+- También se aceptan cuentas antiguas cuyo rol se llamaba Socio.
+
+VALIDACIONES UTILIZADAS
+- trim(): elimina espacios al inicio y al final.
+- empty() e isset(): comprueban campos vacíos o definidos.
+- strlen(): comprueba la longitud del DNI.
+- filter_var(): valida correos y valores numéricos.
+- preg_match(): comprueba que el DNI tenga ocho dígitos.
+- password_hash(): guarda la contraseña como hash.
+- password_verify(): comprueba la contraseña al iniciar sesión.
+- Las consultas a la base de datos usan sentencias preparadas.
+
+MÓDULOS ADMINISTRATIVOS
+- Socios: registro, edición, listado y asistencia validando membresía vigente.
+- Planes: registro y consulta.
+- Membresías: registro y cálculo automático de fecha final según el plan.
+- Asistencias: registro y consulta.
+- Pagos: registro y consulta vinculados a una membresía.
+- Rutinas: registro, consulta y actualización.
+- Asignación de rutinas: asignación y finalización.
+- Seguimiento: registro e historial de medidas.
+- Usuarios y roles: administración de cuentas y roles.

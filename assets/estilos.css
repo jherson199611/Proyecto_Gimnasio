@@ -1,0 +1,399 @@
+/* Estilo sencillo en blanco y negro para todo el sistema */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 8px;
+    background: #ffffff;
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    line-height: normal;
+}
+
+a,
+a:visited {
+    color: #000000;
+    text-decoration: underline;
+}
+
+h1 {
+    display: block;
+    font-size: 2em;
+    margin: 0.67em 0;
+}
+
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin: 0.83em 0;
+}
+
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin: 1em 0;
+}
+
+p {
+    margin: 1em 0;
+}
+
+/* Encabezado sin franjas ni fondos de color */
+.barra-superior {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    background: #ffffff;
+    border: 0;
+}
+
+.marca {
+    color: #000000;
+    font-size: inherit;
+    font-weight: normal;
+    letter-spacing: normal;
+    text-decoration: none;
+}
+
+.nav-superior {
+    display: block;
+    margin: 12px 0;
+}
+
+.nav-superior a {
+    margin-right: 12px;
+    color: #000000;
+}
+
+.contenedor {
+    width: auto;
+    max-width: none;
+    margin: 0;
+}
+
+.subtitulo-pagina {
+    margin: 1em 0;
+    color: #000000;
+}
+
+/* Cuadros simples para los módulos y datos */
+.tarjetas-menu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.tarjeta-modulo,
+.tarjeta-dato {
+    min-width: 0;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.tarjeta-modulo {
+    display: block;
+    min-height: 0;
+}
+
+.tarjeta-modulo h3 {
+    margin-top: 0;
+}
+
+.tarjeta-modulo p {
+    margin: 8px 0;
+    color: #000000;
+    font-size: inherit;
+}
+
+.enlace-cuadro {
+    display: inline-block;
+    padding: 3px 7px;
+    color: #000000;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 0;
+    font-size: inherit;
+    font-weight: normal;
+}
+
+.enlace-cuadro:hover {
+    background: #ffffff;
+    text-decoration: underline;
+}
+
+/* Formularios e inputs sencillos, como los controles predeterminados */
+form {
+    max-width: none;
+    margin: 1em 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+label {
+    display: inline-block;
+    margin: 5px 0;
+    color: #000000;
+    font-weight: normal;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: auto;
+    min-height: 0;
+    max-width: 100%;
+    padding: 2px;
+    color: #000000;
+    background: #ffffff;
+    border: 1px solid #767676;
+    border-radius: 0;
+    font-family: Arial, sans-serif;
+    font-size: 13.3333px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]) {
+    min-width: 210px;
+}
+
+textarea {
+    min-width: 210px;
+    vertical-align: top;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: auto;
+    border-color: #000000;
+}
+
+button,
+input[type="submit"] {
+    min-height: 0;
+    padding: 2px 7px;
+    color: buttontext;
+    background: buttonface;
+    border: 2px outset buttonborder;
+    border-radius: 0;
+    font-family: Arial, sans-serif;
+    font-size: 13.3333px;
+    font-weight: normal;
+    cursor: default;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: buttonface;
+}
+
+/* Tablas con líneas negras simples */
+table {
+    width: auto;
+    max-width: 100%;
+    margin: 16px 0 24px;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 0;
+    overflow: visible;
+    box-shadow: none;
+}
+
+th,
+td {
+    padding: 2px 4px;
+    border: 1px solid #000000;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #ffffff;
+    color: #000000;
+    font-size: inherit;
+}
+
+td form {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+.alerta,
+.alerta-ok {
+    max-width: none;
+    padding: 6px;
+    color: #000000;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 0;
+}
+
+.seccion-cliente {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.dato-etiqueta {
+    color: #000000;
+    font-size: inherit;
+}
+
+.dato-valor {
+    margin-top: 5px;
+    font-size: inherit;
+    font-weight: bold;
+}
+
+.nota-ayuda {
+    color: #000000;
+    font-size: inherit;
+}
+
+/* Login: selección de rol en dos cuadros sin iconos ni colores */
+.login-contenedor {
+    display: block;
+    min-height: 0;
+    padding: 0;
+}
+
+.login-card {
+    width: auto;
+    max-width: none;
+    padding: 0;
+    background: #ffffff;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.login-card h1 {
+    margin: 0.67em 0;
+    font-size: 2em;
+}
+
+.login-intro {
+    margin: 1em 0;
+    color: #000000;
+}
+
+.login-card form {
+    max-width: none;
+    margin: 1em 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.login-card form > label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+.login-card input:not([type="radio"]) {
+    width: auto;
+}
+
+.opciones-rol {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(180px, 240px));
+    gap: 10px;
+    margin: 8px 0 16px;
+}
+
+.opcion-rol {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.opcion-rol input {
+    position: static;
+    opacity: 1;
+    pointer-events: auto;
+    margin: 3px;
+}
+
+.opcion-contenido {
+    display: block;
+    min-height: 0;
+    flex: 1;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 0;
+    transition: none;
+}
+
+.opcion-contenido strong {
+    display: block;
+    color: #000000;
+    font-size: inherit;
+}
+
+.opcion-contenido small {
+    display: block;
+    margin-top: 3px;
+    color: #000000;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.opcion-rol input:checked + .opcion-contenido {
+    padding: 7px;
+    background: #ffffff;
+    border: 2px solid #000000;
+}
+
+.opcion-rol input:focus-visible + .opcion-contenido {
+    outline: 1px dotted #000000;
+}
+
+.boton-login {
+    width: auto;
+    margin-top: 12px;
+}
+
+.texto-error {
+    margin: 0 0 14px;
+    color: #000000;
+    border: 1px solid #000000;
+    padding: 6px;
+}
+
+@media (max-width: 700px) {
+    .tarjetas-menu,
+    .seccion-cliente {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjetas-menu,
+    .seccion-cliente,
+    .opciones-rol {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
